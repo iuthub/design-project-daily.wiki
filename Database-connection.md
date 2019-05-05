@@ -1,2 +1,2 @@
--[How to connect to a database in PHP](https://www.youtube.com/watch?v=ILyf16MEvHM)
--[how to connect html form with database](https://www.youtube.com/watch?v=gzZ-bb11Q_s)
+- [How to connect to a database in PHP](https://www.youtube.com/watch?v=ILyf16MEvHM)
+- [how to connect html form with database](https://www.youtube.com/watch?v=gzZ-bb11Q_s)
